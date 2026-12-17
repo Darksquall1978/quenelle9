@@ -17,7 +17,7 @@
   "RequireUpdate": true,
   "MainProfileName": "Jouer",
   "ExtraProfiles": [],
-  "LauncherVersion": "2.6",
+  "LauncherVersion": "2.7",
   "MusicFile": "",
   "MusicVolume": 50,
   "ClickSoundFile": "",
@@ -767,7 +767,7 @@
         "TextureStates": true
       },
       "Action": "url",
-      "Target": "https://",
+      "Target": "http://26.57.19.227:8080/forum",
       "Arguments": "",
       "Tooltip": ""
     },
