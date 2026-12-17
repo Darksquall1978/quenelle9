@@ -1,5 +1,5 @@
 {
-  "Version": "2.5.0",
+  "Version": "2.5.1",
   "BaseUrl": "https://raw.githubusercontent.com/Darksquall1978/quenelle9/main/",
   "Files": [
     {
@@ -11,43 +11,13 @@
       "Path": "Outils/supprcache.bat",
       "Sha256": "AFB44F4A29AE58C4D3F82131D979C1EFA28DB9F93B3836CF2E38D64467BBCC0C",
       "Size": 251
-    },
-    {
-      "Path": "Data/frFR/realmlist.wtf",
-      "Sha256": "BF09432E388D5D29E739BC203EC2B28F6AC7C43AC4D3E94E7F3066C901123485",
-      "Size": 57
-    },
-    {
-      "Path": "Outils/Addons/abiratobots.bat",
-      "Sha256": "490456D87B097DCA1C5C7C3AD82046E8E456570E84D963FE9606E8ABE6E4C9F5",
-      "Size": 120
-    },
-    {
-      "Path": "Outils/Addons/bagnon.bat",
-      "Sha256": "ED6FDB84CB8A88354D9F904C3268ED8353B58BB1C1532C9A084F9FEC76721DA3",
-      "Size": 483
-    },
-    {
-      "Path": "Outils/Addons/OneBag3.bat",
-      "Sha256": "092D195B816C5A9963452465E19612454FDF850DD91D95E31EB053BB0C181E2A",
-      "Size": 111
-    },
-    {
-      "Path": "Outils/Addons/QuestHelper.bat",
-      "Sha256": "9A195622DD0DB18BAA0D3B2191D2392F59211B7BBC6C1891E0525F09D8E70CA8",
-      "Size": 119
-    },
-    {
-      "Path": "Outils/Addons/Recount.bat",
-      "Sha256": "B3D1D722EACF1C97FA68E29C6ABAA0D2DD20D69F544A5C472A7D7D9EAC64ABDA",
-      "Size": 111
     }
   ],
   "Launcher": {
-    "Version": "2.5.0",
+    "Version": "2.5.1",
     "Url": "",
     "Sha256": "",
     "ConfigUrl": "wowLauncher.appm",
-    "ConfigSha256": "9C3C0810352807AFBE094FA96B4D8F24173311C10BFF55B72AF2AB872378EB89"
+    "ConfigSha256": "73F8FEE4AB778B788B3E380F532159C9DA9900219A217971FF0E6452AD72E39D"
   }
 }
