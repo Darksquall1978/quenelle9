@@ -1,5 +1,5 @@
 {
-  "Version": "2.9",
+  "Version": "2.5.0",
   "BaseUrl": "https://raw.githubusercontent.com/Darksquall1978/quenelle9/main/",
   "Files": [
     {
@@ -11,6 +11,11 @@
       "Path": "Outils/supprcache.bat",
       "Sha256": "AFB44F4A29AE58C4D3F82131D979C1EFA28DB9F93B3836CF2E38D64467BBCC0C",
       "Size": 251
+    },
+    {
+      "Path": "Data/frFR/realmlist.wtf",
+      "Sha256": "BF09432E388D5D29E739BC203EC2B28F6AC7C43AC4D3E94E7F3066C901123485",
+      "Size": 57
     },
     {
       "Path": "Outils/Addons/abiratobots.bat",
@@ -38,5 +43,11 @@
       "Size": 111
     }
   ],
-  "Launcher": null
+  "Launcher": {
+    "Version": "2.5.0",
+    "Url": "",
+    "Sha256": "",
+    "ConfigUrl": "wowLauncher.appm",
+    "ConfigSha256": "9C3C0810352807AFBE094FA96B4D8F24173311C10BFF55B72AF2AB872378EB89"
+  }
 }
