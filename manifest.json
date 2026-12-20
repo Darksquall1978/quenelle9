@@ -1,12 +1,7 @@
 {
-  "Version": "2.5.13",
+  "Version": "2.5.14",
   "BaseUrl": "https://raw.githubusercontent.com/Darksquall1978/quenelle9/main/",
   "Files": [
-    {
-      "Path": "test.bat",
-      "Sha256": "6560BFE9521E9A683A7812CA3CEC5465D93F5A5BEC69890CEC431D7234B8B0DC",
-      "Size": 63
-    },
     {
       "Path": "WebView2Loader.dll",
       "Sha256": "AAB9CEDC175F7C4173A864E4D8B5708CCDE7A2BD5FD07EA7365E85944E6AAFF3",
@@ -19,10 +14,10 @@
     }
   ],
   "Launcher": {
-    "Version": "2.5.13",
+    "Version": "2.5.14",
     "Url": "",
     "Sha256": "",
     "ConfigUrl": "wowLauncher.appm",
-    "ConfigSha256": "02671DB610DFF29CE74C25614B92BD7D67ACF7C0F5E3D3B4B376C6B97B933A09"
+    "ConfigSha256": "1FE5B5056D54C0FB37D4169CB52D40588A50B2D360708D82410D2B63648C53D6"
   }
 }
