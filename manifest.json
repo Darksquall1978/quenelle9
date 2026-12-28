@@ -1,5 +1,5 @@
 {
-  "Version": "2.5.26",
+  "Version": "2.5.27",
   "BaseUrl": "https://raw.githubusercontent.com/Darksquall1978/quenelle9/main/",
   "Files": [
     {
@@ -19,10 +19,10 @@
     }
   ],
   "Launcher": {
-    "Version": "2.5.26",
+    "Version": "2.5.27",
     "Url": "",
     "Sha256": "",
     "ConfigUrl": "wowLauncher.appm",
-    "ConfigSha256": "65CB289FECE8C148D6D2014B0A8985B458A1D9EF5857F2DD58815BA5EBD58401"
+    "ConfigSha256": "44A4AEBEA90173F00A2499ACA017FF2D23F8C295ABEFCACDF624D5771B52C8C9"
   }
 }
