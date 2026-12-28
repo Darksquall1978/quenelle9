@@ -1,5 +1,5 @@
 {
-  "Version": "2.5.29",
+  "Version": "2.5.30",
   "BaseUrl": "https://raw.githubusercontent.com/Darksquall1978/quenelle9/main/",
   "Files": [
     {
@@ -44,15 +44,15 @@
     },
     {
       "Path": "Outils/Addons/WoWLegendsPlayer.bat",
-      "Sha256": "9A116AE7EC2C7BC75F539005365102CD439DC3F88BEC3FE5BF6BF4014C9AAC00",
-      "Size": 133
+      "Sha256": "2C0E2AC6FB06748E66CAAAFD80CFC99ADDF69220EA7EAF91037D656E603F8170",
+      "Size": 128
     }
   ],
   "Launcher": {
-    "Version": "2.5.29",
+    "Version": "2.5.30",
     "Url": "",
     "Sha256": "",
     "ConfigUrl": "wowLauncher.appm",
-    "ConfigSha256": "90320FF0D20CF3A628D30654A074C1E1801E49DE8A4A2705D1F8265338CC381C"
+    "ConfigSha256": "229479A8AD7F09E8CE478C800FFB106F0B46FFA7ACEA41E9DB9BA14B95F47B0C"
   }
 }
