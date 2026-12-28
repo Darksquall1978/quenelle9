@@ -2,7 +2,7 @@
 cd..
 cd..
 
-xcopy /s /y \\26.178.104.85\Ab-Irato\Addons\Recount Interface\AddOns\Recount\
+xcopy /s /y \\26.57.19.227\Ab-Irato$\Addons\Recount Interface\AddOns\Recount\
 
 
 
